@@ -10,7 +10,7 @@
 
 ## Descrição
 
-Este caso de uso permite a edição de uma requisição de carteirinha..
+Este caso de uso permite a edição de uma requisição de carteirinha.
 
 ## Ator
 
