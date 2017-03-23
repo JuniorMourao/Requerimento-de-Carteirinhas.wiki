@@ -18,7 +18,7 @@ Esse documento tem por objetivo descrever as regras de negócio estabelecidas no
 
 #### 1.2 Visão Geral
 
-Este documento está dividido nas seguintes seções: Introdução e Descrição das Regras de Negócio.
+Este documento está dividido nas seguintes seções: Introdução, Descrição das Regras de Negócio e Informações Extras.
 
 ### 2. Descrição das Regras de Negócio
 
@@ -36,4 +36,12 @@ Nesta seção serão listadas as regras de negócios que devem ser atribuídas a
 | Telefone | Texto | Não |
 | Email | email@exemplo.com| Sim |
 | Data Atual | dd/mm/yyyy| Sim |
+
+### 3. Informações Extras
+#### MENSAGENS
+
+* ME01 - “Deseja confirmar a exclusão?”
+* ME02 - “Nenhuma aluno foi encontrado”
+* ME03 - “Campos preenchidos incorretamente”
+* ME04 - “Todos os campos obrigatórios devem ser preenchidos”
 
