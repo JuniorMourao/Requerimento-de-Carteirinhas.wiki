@@ -22,7 +22,7 @@ Pelo menos uma requisição de carteirinha cadastrada no sistema.
 
 ## Fluxo Básico
 
-1. O usuário executa o Caso de Uso [Consultar Usuário](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-UC03-Consultar-Requisi%C3%A7%C3%A3o-de-Carteirinha#fluxo-b%C3%A1sico).
+1. O usuário executa o Caso de Uso [Consultar Requisição de Carteirinha](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-UC03-Consultar-Requisi%C3%A7%C3%A3o-de-Carteirinha#fluxo-b%C3%A1sico).
 2. O Usuário escolhe a opção para excluir uma usuário.
 3. O sistema apresenta uma mensagem de confirmação de exclusão.
 4. O Usuário confirma a exclusão
