@@ -10,7 +10,7 @@
 
 ## Descrição
 
-Este caso de uso permite a criação de uma nova requisição de carteirinha..
+Este caso de uso permite a criação de uma nova requisição de carteirinha.
 
 ## Ator
 
@@ -39,4 +39,4 @@ Usuário criado.
 
 ## Fluxo de Exceção
 
-FE01 - No passo 04 do fluxo básico, o sistema faz a validação dos campos. Caso os campos não estejam de acordo com a [RN01](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#requisi%C3%A7%C3%A3o), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
+FE01 - No passo 04 do fluxo básico, o sistema faz a validação dos campos. Caso os campos não estejam de acordo com a [RN01](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#requisi%C3%A7%C3%A3o), o sistema exibe uma mensagem informando o ocorrido [ME04 ou ME05](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#mensagens) e volta ao passo 2 do fluxo principal.
