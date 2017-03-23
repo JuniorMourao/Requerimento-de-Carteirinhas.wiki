@@ -24,11 +24,12 @@ Pelo menos uma requisição de carteirinha cadastrada no sistema.
 
 1. O usuário escolhe a opção de consultar Requisição de Carteirinha.
 2. O Usuário escolhe a opção para alterar uma Requisição de Carteirinha.
-3. O sistema exibe os dados atuais da requisição do aluno [RN01](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#requisi%C3%A7%C3%A3o).
-4. O Usuário altera o(s) campo(s) desejado(s) e solicita a confirmação da alteração.
-5. O sistema realiza a validação dos dados preenchidos [RN01](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#requisi%C3%A7%C3%A3o).
-6. sistema realiza a alteração da requisição de carteirinha.
-7. O caso de uso é encerrado.
+3. O sistema solicita ao Usuário os dados do aluno para consulta.
+4. O sistema exibe os dados atuais da requisição do aluno [RN01](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#requisi%C3%A7%C3%A3o).
+5. O Usuário altera o(s) campo(s) desejado(s) e solicita a confirmação da alteração.
+6. O sistema realiza a validação dos dados preenchidos [RN01](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#requisi%C3%A7%C3%A3o).
+7. sistema realiza a alteração da requisição de carteirinha.
+8. O caso de uso é encerrado.
 
 ## Fluxos Alternativos
 
