@@ -18,9 +18,9 @@ Esse documento tem por objetivo descrever as regras de negócio estabelecidas no
 
 #### 1.2 Visão Geral
 
-Este documento está dividido nas seguintes seções: Introdução, Definições e Descrição das Regras de Negócio.
+Este documento está dividido nas seguintes seções: Introdução e Descrição das Regras de Negócio.
 
-### 2. Definições
+### 2. Descrição das Regras de Negócio
 
 Nesta seção serão listadas as regras de negócios que devem ser atribuídas ao sistema para o seu correto funcionamento. Cada Regra de negócio está identificada por um código denominado RN e o número da mesma.
 
