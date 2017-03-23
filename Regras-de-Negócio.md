@@ -27,7 +27,7 @@ Nesta seção serão listadas as regras de negócios que devem ser atribuídas a
 ##### Requisição
 | ID | Descrição |
 | --- | --- |
-| RN01 -  | O usuário durante a realização do cadastro no sistema, deverá informar os seguintes campos a serem preenchidos no cadastro: |
+| RN01 | O usuário durante a realização do cadastro no sistema, deverá informar os seguintes campos a serem preenchidos no cadastro: |
 
 | Campo | Formato | Obrigatoriedade |
 | --- | --- | --- |
