@@ -44,4 +44,5 @@ Nesta seção serão listadas as regras de negócios que devem ser atribuídas a
 * ME02 - “Nenhuma aluno foi encontrado”
 * ME03 - “Campos preenchidos incorretamente”
 * ME04 - “Todos os campos obrigatórios devem ser preenchidos”
+* ME05 - "Sua carteirinha pode ter chegado. Por favor, procure o CA de Computação"
 
