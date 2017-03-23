@@ -1,4 +1,4 @@
-# UC03 - Editar Requisição de Carteirinha
+# UC03 - Consultar Requisição de Carteirinha
 
 ### Versão 1.0
 
@@ -10,7 +10,7 @@
 
 ## Descrição
 
-Este caso de uso permite a consulta de uma requisição de carteirinha..
+Este caso de uso permite a consulta de uma requisição de carteirinha.
 
 ## Ator
 
