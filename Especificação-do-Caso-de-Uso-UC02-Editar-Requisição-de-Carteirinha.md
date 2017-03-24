@@ -25,7 +25,7 @@ Pelo menos uma requisição de carteirinha cadastrada no sistema.
 1. O usuário executa o Caso de Uso [Consultar Requisição de Carteirinha](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-UC03-Consultar-Requisi%C3%A7%C3%A3o-de-Carteirinha#fluxo-b%C3%A1sico).
 2. O Usuário escolhe a opção editar.
 3. O Usuário edita o(s) campo(s) desejado(s) e solicita a confirmação da alteração.
-4. O sistema realiza a validação dos dados preenchidos [RN01](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#requisi%C3%A7%C3%A3o).
+4. O sistema realiza a validação dos dados preenchidos [FE01](https://github.com/JuniorMourao/Requerimento-de-Carteirinhas/wiki/Regras-de-Neg%C3%B3cio#requisi%C3%A7%C3%A3o).
 5. O sistema realiza a alteração da requisição de carteirinha.
 6. O caso de uso é encerrado.
 
