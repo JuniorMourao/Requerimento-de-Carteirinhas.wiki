@@ -32,7 +32,7 @@ Nesta seção serão listadas as regras de negócios que devem ser atribuídas a
 | Campo | Formato | Obrigatoriedade | Descrição |
 | --- | --- | --- | --- |
 | Nome do Aluno | Texto | Sim | Nome completo do aluno |
-| Matrícula | Numérico | Sim | Matrícula do aluno  |
+| Matrícula | Numérico | Sim | Matrícula do aluno |
 | Telefone | Texto | Não | Telefone do aluno |
 | E-mail | email@exemplo.com| Sim | E-mail para contato. Será usado posteriormente para contactar o aluno quando a data passada no campo 'Previsão de Entrega' expirar |
 | Previsão de Entrega | dd/mm/yyyy| Sim | Indisponível para edição. Data atual acrescentada de 60 (sessenta) dias úteis. Essa data deverá vir preenchida quando o usuário abre este formulário de cadastro |
